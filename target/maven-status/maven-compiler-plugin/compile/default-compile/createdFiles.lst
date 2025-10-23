@@ -1,0 +1,10 @@
+com\examly\springapp\configuration\CorsConfigBean.class
+com\examly\springapp\configuration\JWTUtil.class
+com\examly\springapp\configuration\TestSecurityConfig.class
+com\examly\springapp\service\StudentAttendanceServiceImpl.class
+com\examly\springapp\SpringappApplication.class
+com\examly\springapp\repository\StudentAttendanceRepository.class
+com\examly\springapp\service\StudentAttendanceService.class
+com\examly\springapp\configuration\SecurityConfig.class
+com\examly\springapp\model\StudentAttendance.class
+com\examly\springapp\controller\SimpleController.class
